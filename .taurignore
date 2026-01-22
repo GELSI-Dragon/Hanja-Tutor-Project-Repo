@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.env
+.env.local
+*.log
+dist
+out
+src-tauri/target
+HanjaTutor_v1
+hanja-tutor.exe
+hanja-tutor.zip
+*.exe
+*.zip
