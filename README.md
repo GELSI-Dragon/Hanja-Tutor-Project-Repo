@@ -2,13 +2,17 @@
 
 한국어문회 준4급 배정한자 750자 교육 튜터링 SaaS 플랫폼
 
+This repositories is involved with hanja-tutor SaaS Project.
+
 ## 기능
 
-- 750개 한자 학습 시스템
+- 750개 한자 학습 시스템 (8급 50자, 7급 150자, 준6급 225자, 준5급 400자, 준4급 750자)
 - 개인별 학습 진행 상황 추적
 - 퀴즈 및 테스트 기능
+- 시험 모드 (훈음 입력 시험, 한자 쓰기 시험)
 - 학습 통계 및 대시보드
 - 반복 학습 시스템
+- Tauri 기반 데스크톱 애플리케이션
 
 ## 시작하기
 
@@ -58,18 +62,23 @@ npm run dev
 ## 프로덕션 빌드
 
 ```bash
-# 프로덕션 빌드 생성
+# 프로덕션 빌드 생성 (정적 HTML)
 npm run build
 
-# 프로덕션 서버 실행
-npm start
+# Tauri 데스크톱 앱 빌드
+npm run tauri:build:windows
 ```
 
 ## 기술 스택
 
-- Next.js 14
+- Next.js 14 (App Router)
 - React 18
 - TypeScript
 - Tailwind CSS
 - Zustand (상태 관리)
-- Framer Motion (애니메이션)
+- Tauri (데스크톱 애플리케이션 프레임워크)
+- Rust (Tauri 백엔드)
+
+## 라이선스
+
+Apache-2.0
